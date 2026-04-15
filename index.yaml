@@ -3,7 +3,7 @@ entries:
   demochart:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-04-15T11:44:09.729829+01:00"
+    created: "2026-04-15T16:08:55.184381+01:00"
     description: A Helm chart for Kubernetes
     digest: 79945c490540d862682eace6efdfe4f886f57b8e580ee81576bd481b6923cf53
     name: demochart
@@ -11,4 +11,20 @@ entries:
     urls:
     - demochart-0.1.0.tgz
     version: 0.1.0
-generated: "2026-04-15T11:44:09.726315+01:00"
+  tomcat:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-04-15T16:08:55.18683+01:00"
+    dependencies:
+    - alias: apptomcat
+      name: tomcat
+      repository: https://charts.bitnami.com/bitnami
+      version: 13.4.8
+    description: A Helm chart for Kubernetes
+    digest: bf314a9acbf7f43a0bfbd7c93be1142963f1ae9ba0f55457b6c324124dea2bf3
+    name: tomcat
+    type: application
+    urls:
+    - tomcat-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-04-15T16:08:55.183698+01:00"
